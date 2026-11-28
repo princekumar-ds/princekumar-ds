@@ -1,15 +1,18 @@
 # Hi, I'm Prince Kumar 👋
-Data Science Fresher | ML | Power BI | Generative AI
 
-🔭 Currently: Data Science Intern @ First Quadrant Labs
-🎓 Certified: Data Science with Gen AI – Boston Institute of Analytics
+Python Backend Developer (Fresher) | Flask | REST APIs | MySQL
+
+🔭 Currently: Data Science On-the-Job Trainee @ First Quadrant Labs
+🎓 Diploma in Data Science & Generative AI, Boston Institute of Analytics
 📍 New Delhi, India
 
 ## 🛠️ Skills
-Python | Scikit-learn | XGBoost | Power BI | SQL | Streamlit | NLTK
+
+**Backend:** Python, Flask, REST APIs, JWT, SQLAlchemy, MySQL, PostgreSQL
+**Tools:** Git, GitHub, Docker, Linux, Postman
+**Data Science:** Pandas, Scikit-learn, XGBoost, Power BI, Streamlit
 
 ## 📂 Projects
-- 🔍 Fraud Detection System (XGBoost, SMOTE, Streamlit)
-- 💬 COVID-19 Sentiment Analysis (NLP, TF-IDF)
-- 🏠 Housing Price Prediction (LSTM, TensorFlow)
-- 😴 Sleep Disorder Prediction (Internship – First Quadrant Labs)
+
+- 🛒 **Zepto Clone Backend** (Flask, SQLAlchemy, MySQL, JWT): REST API with GET, POST, PUT, PATCH endpoints, role-based access, 7 relational tables, tested in Postman. [Code](https://github.com/princekumar-ds/zepto-backend-api)
+- 🔍 **Fraud Detection System** (XGBoost, SMOTE, Streamlit): end-to-end ML pipeline with real-time prediction web app.
