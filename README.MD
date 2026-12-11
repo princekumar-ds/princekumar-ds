@@ -1,6 +1,6 @@
 # Hi, I'm Prince Kumar 👋
 
-Python Backend Developer (Fresher) | Flask | REST APIs | MySQL
+Python Backend  and ai engineer | Flask | REST APIs | MySQL
 
 🔭 Currently: Data Science On-the-Job Trainee @ First Quadrant Labs
 🎓 Diploma in Data Science & Generative AI, Boston Institute of Analytics
